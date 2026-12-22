@@ -33,20 +33,6 @@ Create a production build with:
 npm run build
 ```
 
-## Deploy
-
-### Vercel
-
-Import this repository into Vercel. The included `vercel.json` uses `npm ci`, runs `npm run build`, and publishes the `dist` directory.
-
-### GitHub Pages
-
-Push to `main` and the included GitHub Actions workflow builds the site and deploys the `dist` directory to GitHub Pages. In the repository settings, set Pages to use GitHub Actions.
-
-### Any static host
-
-Run `npm ci` and `npm run build`, then serve the generated `dist` directory. The Vite build uses relative asset paths, so it works from a root domain or a repository subpath.
-
 ## Structure
 
 - `src/App.jsx` contains the portfolio interface and interactions.
