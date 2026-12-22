@@ -323,8 +323,8 @@ svg { width: 1rem; height: 1rem; fill: none; stroke: currentColor; stroke-width:
 
 /* The cursor stays small, high-contrast, and visible against both auroras. */
 :root[data-theme='dark'] { --cursor-color: #78f0ca; --cursor-halo: rgba(7, 17, 28, .92); }
-.cursor-dot { width: .42rem; height: .42rem; background: var(--cursor-color); box-shadow: 0 0 0 2px var(--cursor-halo), 0 0 0 3px var(--cursor-color); will-change: left, top; }
-.cursor-ring { width: 2.15rem; height: 2.15rem; border: 1.5px solid var(--cursor-color); background: color-mix(in srgb, var(--cursor-color) 8%, transparent); box-shadow: 0 0 0 1px var(--cursor-halo); will-change: left, top, width, height; transition: left 70ms linear, top 70ms linear, width 180ms ease, height 180ms ease, border-color 180ms ease; }
+.cursor-dot { width: .42rem; height: .42rem; background: var(--cursor-color); box-shadow: 0 0 0 2px var(--cursor-halo), 0 0 0 3px var(--cursor-color); will-change: left, top; transition: left 70ms cubic-bezier(.22,.75,.25,1), top 70ms cubic-bezier(.22,.75,.25,1); }
+.cursor-ring { width: 2.15rem; height: 2.15rem; border: 1.5px solid var(--cursor-color); background: color-mix(in srgb, var(--cursor-color) 8%, transparent); box-shadow: 0 0 0 1px var(--cursor-halo); will-change: left, top, width, height; transition: left 150ms cubic-bezier(.18,.72,.22,1), top 150ms cubic-bezier(.18,.72,.22,1), width 180ms ease, height 180ms ease, border-color 180ms ease; }
 @media (pointer: fine) { .cursor-dot, .cursor-ring { display: block; } }
 @media (pointer: coarse) { .cursor-dot, .cursor-ring, .cursor-glow { display: none; } }
 
